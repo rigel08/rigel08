@@ -6,6 +6,8 @@ I build medical AI models and then try to break them. Every project below is tes
 second hospital or source, reports 95% confidence intervals, and asks one question:
 **is the model looking at the patient, or at the care around the patient?**
 
+**Portfolio:** [rigel08.github.io/portfolio-site](https://rigel08.github.io/portfolio-site/) · **Paper:** [Sepsis or worried doctors? (PDF)](https://github.com/rigel08/sepsis-early-warning/blob/main/paper/worried_doctors.pdf)
+
 ## Healthcare AI
 
 | Project | What I found | Stack |
